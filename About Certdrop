@@ -1,0 +1,15 @@
+CertDrop
+
+Let's Encrypt Certificates - The easy way
+
+A free graphical tool for Windows and Linux that gets a free"Let's Encrypt" SSL certificate, keeps it renewed and puts it where your software needs it.
+
+1. Simple graphical interface
+2. Free software, free SSL certificates
+3. Simple setup wizard walks you through your setup step by step and verifies your answers
+4. Quick add for advanced users
+5. Automatic certificate renewal and copies your certificates to a custom location and optionally restarts your software that uses it
+6. Linux (Debian) and Windows support including IIS support in Windows
+7. Supports 210 different DNS providers
+8. Built on the open-source lego client
+
